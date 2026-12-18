@@ -1,31 +1,29 @@
-# Change these first
-owner: upptime # Your GitHub organization or username, where this repository lives
-repo: upptime # The name of this repository
+# HouseFacts public status page: https://status.housefacts.com
+# Upptime checks each site from GitHub Actions every 5 minutes, opens a GitHub
+# issue when one goes down, and publishes the page with GitHub Pages. It runs on
+# GitHub, not GCP, so it stays up when HouseFacts is down.
+owner: FactsCorp
+repo: housefacts-status
 
 sites:
-  - name: Google
-    url: https://www.google.com
-  - name: Wikipedia
-    url: https://en.wikipedia.org
-  - name: Hacker News
-    url: https://news.ycombinator.com
-  - name: Secret Site
-    url: $SECRET_SITE
+  - name: Website
+    url: https://www.housefacts.com
+  - name: HouseFacts Platform
+    url: https://platform.housefacts.com
+  - name: API
+    url: https://api-backend-496501588724.us-central1.run.app/health
+
+# Downtime issues are assigned here, for triage under the Incident Reporting Method.
+assignees:
+  - tstult5
 
 status-website:
-  # Add your custom domain name, or remove the `cname` line if you don't have a domain
-  # Uncomment the `baseUrl` line if you don't have a custom domain and add your repo name there
-  cname: demo.upptime.js.org
-  # baseUrl: /your-repo-name
-  logoUrl: https://raw.githubusercontent.com/upptime/upptime.js.org/master/static/img/icon.svg
-  name: Upptime
-  introTitle: "**Upptime** is the open-source uptime monitor and status page, powered entirely by GitHub."
-  introMessage: This is a sample status page which uses **real-time** data from our [GitHub repository](https://github.com/upptime/upptime). No server required — just GitHub Actions, Issues, and Pages. [**Get your own for free**](https://github.com/upptime/upptime)
+  cname: status.housefacts.com
+  name: HouseFacts Status
+  introTitle: "HouseFacts system status"
+  introMessage: Live status of the HouseFacts website, platform and API, checked every 5 minutes. Card and bank payments are processed by Stripe; see [Stripe's status page](https://status.stripe.com) for payment processing.
   navbar:
     - title: Status
       href: /
-    - title: GitHub
-      href: https://github.com/$OWNER/$REPO
-
-# Upptime also supports notifications, assigning issues, and more
-# See https://upptime.js.org/docs/configuration
+    - title: HouseFacts
+      href: https://www.housefacts.com
