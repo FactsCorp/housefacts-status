@@ -21,10 +21,10 @@ status-website:
   cname: status.housefacts.com
   name: HouseFacts Status
   # Styled to match housefacts-web; see assets/housefacts.css.
-  logoUrl: /housefacts-logo.svg
+  logoUrl: https://status.housefacts.com/housefacts-logo.svg
   hideNavTitle: true
-  favicon: /housefacts-favicon.ico
-  themeUrl: /housefacts.css
+  favicon: https://status.housefacts.com/housefacts-favicon.ico
+  themeUrl: https://status.housefacts.com/housefacts.css
   links:
     - rel: stylesheet
       href: https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700&display=swap
