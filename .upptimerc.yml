@@ -20,6 +20,14 @@ assignees:
 status-website:
   cname: status.housefacts.com
   name: HouseFacts Status
+  # Styled to match housefacts-web; see assets/housefacts.css.
+  logoUrl: /housefacts-logo.svg
+  hideNavTitle: true
+  favicon: /favicon.ico
+  themeUrl: /housefacts.css
+  links:
+    - rel: stylesheet
+      href: https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700&display=swap
   introTitle: "HouseFacts system status"
   introMessage: Live status of the HouseFacts website, platform and API, checked every 5 minutes. Card and bank payments are processed by Stripe; see [Stripe's status page](https://status.stripe.com) for payment processing.
   navbar:

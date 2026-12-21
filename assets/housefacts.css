@@ -1,0 +1,71 @@
+/* HouseFacts theme for the status page, drawn from housefacts-web
+   (app/assets/css/main.css). Loaded through status-website.themeUrl, so it
+   replaces Upptime's light and dark themes; the web app has no dark mode
+   either. Upptime copies assets/ to the site root. */
+:root {
+  --body-background-color: #faf9f6; /* base-100, cream */
+  --body-text-color: #031e18; /* primary-600, logo ink */
+  --card-background-color: #ffffff;
+  --card-border-color: #dadddc; /* neutral-300 */
+  --nav-background-color: #ffffff;
+  --nav-border-bottom-color: #dadddc;
+  --nav-current-border-bottom-color: #118c4a; /* primary-300, logo green */
+
+  /* Tags carry white text, so each status colour is dark enough to hold it.
+     Down is Kiln, the brand book's attention colour, not the app red. */
+  --up-border-left-color: #118c4a;
+  --tag-up-background-color: #118c4a;
+  --down-border-left-color: #b83420; /* kiln-600 */
+  --down-background-color: #fff1ee; /* kiln-100 */
+  --tag-down-background-color: #b83420;
+  --degraded-border-left-color: #7e6116; /* warning-800 */
+  --tag-degraded-background-color: #7e6116;
+  --change-background-color: #7e6116;
+  --tag-color: #ffffff;
+
+  --error-button-border-color: #06352b; /* primary-500 */
+  --error-button-background-color: #08473a; /* primary-400, app buttons */
+  --error-button-color: #ffffff;
+  --submit-button-border-color: #06352b;
+  --submit-button-background-color: #08473a;
+  --submit-button-color: #ffffff;
+
+  --graph-opacity: 1;
+  --graph-filter: none;
+}
+
+body {
+  font-family: "Geist", system-ui, sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+h1,
+h2 {
+  font-weight: 600;
+  letter-spacing: -0.02em;
+}
+
+h3 {
+  color: #4a5565; /* ink-muted */
+  opacity: 1;
+}
+
+article,
+.tag,
+a.error-button {
+  border-radius: 0.5rem;
+}
+
+.tag {
+  font-weight: 500;
+}
+
+nav {
+  font-weight: 500;
+}
+
+/* The logo is the full wordmark, so the site name beside it is hidden. */
+nav .logo img {
+  height: 2rem;
+  border-radius: 0;
+}
