@@ -23,7 +23,7 @@ status-website:
   # Styled to match housefacts-web; see assets/housefacts.css.
   logoUrl: /housefacts-logo.svg
   hideNavTitle: true
-  favicon: /favicon.ico
+  favicon: /housefacts-favicon.ico
   themeUrl: /housefacts.css
   links:
     - rel: stylesheet
